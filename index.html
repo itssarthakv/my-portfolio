@@ -1,296 +1,229 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Sarthak Vashisth | Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Sarthak Vashisth — Computer Science student, C++ problem solver, developer and open-source contributor." />
+  <title>Sarthak Vashisth | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sarthak home"><span class="brand-mark">S</span><span>sarthak<span
+          class="muted">.dev</span></span></a>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#about">About</a><a href="#work">Projects</a><a href="#opensource">Open source</a><a href="#contact"
+        class="nav-cta">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
 
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar">
-            <div class="logo">Sarthak.</div>
-
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <button class="menu-btn" id="menuBtn">☰</button>
-        </nav>
-    </header>
-
-
-    <!-- Home -->
-    <section id="home" class="hero">
-
-        <div class="hero-content">
-            <p class="intro">Hello, I'm</p>
-
-            <h1>Sarthak Vashisth</h1>
-
-            <h2>CSE Undergraduate & Aspiring Software Developer</h2>
-
-            <p>
-                I am a Computer Science student interested in
-                Data Structures, Problem Solving and Web Development.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#projects" class="btn">View My Work</a>
-                <a href="#contact" class="btn secondary-btn">Contact Me</a>
-            </div>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & COLLABORATION</div>
+        <p class="hello">Hey, I'm</p>
+        <h1>Sarthak<br><span>Vashisth.</span></h1>
+        <p class="hero-role">Computer Science Student <i>·</i> Developer <i>·</i> Problem Solver</p>
+        <p class="hero-description">I enjoy turning ideas into useful projects, strengthening my problem-solving skills,
+          and learning by building.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↘</span></a>
+          <a class="button button-quiet" href="https://github.com/itssarthakv" target="_blank" rel="noreferrer">GitHub
+            profile <span>↗</span></a>
         </div>
-
+        <div class="hero-meta"><span>BASED IN INDIA</span><span class="meta-line"></span><span>GRAPHIC ERA</span></div>
+      </div>
+      <div class="hero-side">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="profile-card">
+          <div class="profile-top"><span>CURRENT FOCUS</span><span class="live-dot"></span></div>
+          <div class="terminal-line"><span class="prompt">~/sarthak</span> <span class="command">$ whoami</span></div>
+          <div class="terminal-output">curious developer<span class="cursor">_</span></div>
+          <div class="card-divider"></div>
+          <div class="focus-row"><span class="focus-icon">⌘</span>
+            <div><b>DSA with C++</b><small>Building strong fundamentals</small></div>
+          </div>
+          <div class="focus-row"><span class="focus-icon">⌁</span>
+            <div><b>Web development</b><small>Creating practical products</small></div>
+          </div>
+          <div class="focus-row"><span class="focus-icon">↗</span>
+            <div><b>Open source</b><small>Learning with the community</small></div>
+          </div>
+          <div class="card-footer"><span>STATUS</span><span class="available">● LEARNING IN PUBLIC</span></div>
+        </div>
+        <div class="floating-tag tag-one">C++ <span>●</span></div>
+        <div class="floating-tag tag-two">BUILD · LEARN · REPEAT</div>
+      </div>
     </section>
 
-
-    <!-- About -->
-    <section id="about" class="section">
-
-        <h2 class="section-title">About Me</h2>
-
-        <div class="about-content">
-
-            <div>
-                <p>
-                    I am a Computer Science and Engineering undergraduate
-                    at Graphic Era Deemed University, Dehradun.
-                </p>
-
-                <p>
-                    I enjoy solving programming problems and building
-                    practical projects. Currently, I am improving my
-                    skills in Data Structures and Algorithms, C++ and
-                    Web Development.
-                </p>
-
-                <p>
-                    My goal is to become a skilled software developer
-                    and work on meaningful technology projects.
-                </p>
-            </div>
-
-        </div>
-
+    <section class="stats-strip section-wrap">
+      <div><strong>144</strong><span>LeetCode problems<br>solved*</span></div>
+      <div><strong>01+</strong><span>Merged open-source<br>contribution documented</span></div>
+      <div><strong>03</strong><span>Featured personal<br>projects</span></div>
+      <p>*Profile snapshot checked Dec 2026. Counts can change.</p>
     </section>
 
-
-    <!-- Skills -->
-    <section id="skills" class="section">
-
-        <h2 class="section-title">Skills</h2>
-
-        <div class="skills-container">
-
-            <div class="skill-card">
-                <h3>Programming</h3>
-                <p>C, C++, Python, JavaScript</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Data Structures</h3>
-                <p>Arrays, Linked Lists, Stacks, Queues, Trees, BST</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Web Development</h3>
-                <p>HTML, CSS, JavaScript</p>
-            </div>
-
-            <div class="skill-card">
-                <h3>Tools</h3>
-                <p>Git, GitHub, VS Code</p>
-            </div>
-
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading"><span class="section-index">01 / ABOUT</span>
+        <h2>A little about<br><em>what I do.</em></h2>
+      </div>
+      <div class="about-content">
+        <p class="about-lead">I'm a Computer Science student at Graphic Era who likes understanding how things work —
+          then building something with that knowledge.</p>
+        <p>My current focus is strengthening Data Structures & Algorithms in C++, while growing as a developer through
+          hands-on projects and open-source contributions. I value consistency, clear problem-solving, and learning one
+          step at a time.</p>
+        <div class="skill-groups">
+          <div><span class="skill-label">LANGUAGES</span>
+            <p>C++ <b>·</b> C <b>·</b> JavaScript <b>·</b> HTML <b>·</b> CSS</p>
+          </div>
+          <div><span class="skill-label">TOOLS & CONCEPTS</span>
+            <p>Git <b>·</b> GitHub <b>·</b> VS Code <b>·</b> DSA <b>·</b> Supabase</p>
+          </div>
         </div>
-
+      </div>
     </section>
 
-
-    <!-- Projects -->
-    <section id="projects" class="section">
-
-        <h2 class="section-title">Projects</h2>
-
-        <div class="projects-container">
-
-            <div class="project-card">
-
-                <h3>Pollution Monitoring System</h3>
-
-                <p>
-                    A C-based project designed to store, manage,
-                    search, update and analyze pollution data.
-                </p>
-
-                <div class="tags">
-                    <span>C</span>
-                    <span>File Handling</span>
-                    <span>Structures</span>
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <h3>EV Charging Manager</h3>
-
-                <p>
-                    A project concept for managing EV charging stations,
-                    scheduling charging sessions and monitoring
-                    station availability.
-                </p>
-
-                <div class="tags">
-                    <span>C++</span>
-                    <span>DSA</span>
-                    <span>Dijkstra</span>
-                </div>
-
-            </div>
-
-
-            <div class="project-card">
-
-                <h3>Student Portfolio</h3>
-
-                <p>
-                    A responsive personal portfolio website created
-                    using HTML, CSS and JavaScript and deployed using
-                    GitHub Pages.
-                </p>
-
-                <div class="tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                </div>
-
-            </div>
-
-        </div>
-
+    <section class="section-wrap section-block" id="work">
+      <div class="section-heading"><span class="section-index">02 / SELECTED WORK</span>
+        <h2>Things I've<br><em>built.</em></h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured">
+          <div class="project-visual visual-kindora">
+            <div class="visual-window"><span></span><span></span><span></span>
+              <div class="kindora-symbol">k<span>.</span></div><small>small acts. real impact.</small>
+            </div><span class="visual-label">01 — COMMUNITY</span>
+          </div>
+          <div class="project-info">
+            <div class="project-kicker">PERSONAL PROJECT <span>01</span></div>
+            <h3>Kindora</h3>
+            <p>A community platform built around small acts of kindness — bringing people together to share posts and
+              support one another.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Supabase</span></div><a
+              class="text-link" href="https://github.com/itssarthakv/kindora" target="_blank" rel="noreferrer">View
+              source <b>↗</b></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-task">
+            <div class="task-ui">
+              <div class="task-head">today<span>✳</span></div>
+              <div class="task-item checked">✓ <span>Plan the day</span></div>
+              <div class="task-item">○ <span>Finish assignment</span></div>
+              <div class="task-item">○ <span>Review DSA</span></div>
+            </div><span class="visual-label">02 — PRODUCTIVITY</span>
+          </div>
+          <div class="project-info">
+            <div class="project-kicker">PERSONAL PROJECT <span>02</span></div>
+            <h3>TaskMate</h3>
+            <p>A lightweight student task and deadline tracker designed to make everyday planning easier.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="text-link"
+              href="https://github.com/itssarthakv/TaskMate" target="_blank" rel="noreferrer">View source <b>↗</b></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-neon">
+            <div class="game-ui"><span>NEON SURVIVAL</span>
+              <div class="game-orb"></div>
+              <div class="game-floor"></div><small>PLAY · SURVIVE · REPEAT</small>
+            </div><span class="visual-label">03 — BROWSER GAME</span>
+          </div>
+          <div class="project-info">
+            <div class="project-kicker">PERSONAL PROJECT <span>03</span></div>
+            <h3>Neon Survival</h3>
+            <p>A browser arcade game where players dodge enemies, collect glowing gems, and try to survive longer.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="text-link"
+              href="https://sarthakkvashisth.itch.io/neon-survival" target="_blank" rel="noreferrer">Play the game
+              <b>↗</b></a>
+          </div>
+        </article>
+        <article class="project-card project-academic">
+          <div class="project-visual visual-ev">
+            <div class="ev-graphic"><span class="ev-bolt">ϟ</span><span>EV / OPT</span><small>CHARGE SMARTER</small>
+            </div><span class="visual-label">04 — ACADEMIC PBL</span>
+          </div>
+          <div class="project-info">
+            <div class="project-kicker">COLLEGE PROJECT <span>04</span></div>
+            <h3>EV-OPT</h3>
+            <p>An EV charging management system exploring station recommendations, reservations, priority-based
+              scheduling, and power-aware charging.</p>
+            <div class="tags"><span>C++</span><span>Academic PBL</span></div><a class="text-link"
+              href="https://github.com/itssarthakv/EV-OPT" target="_blank" rel="noreferrer">View project <b>↗</b></a>
+          </div>
+        </article>
+      </div>
+      <p class="section-note">More experiments and repositories are available on <a
+          href="https://github.com/itssarthakv?tab=repositories" target="_blank" rel="noreferrer">GitHub ↗</a>.</p>
     </section>
 
-
-    <!-- Education -->
-    <section id="education" class="section">
-
-        <h2 class="section-title">Education</h2>
-
-        <div class="education-card">
-
-            <h3>B.Tech – Computer Science and Engineering</h3>
-
-            <p class="college">
-                Graphic Era Deemed University, Dehradun
-            </p>
-
-            <p>2025 – Present</p>
-
-            <p>
-                Currently pursuing undergraduate studies with a focus
-                on programming, Data Structures and Computer Science.
-            </p>
-
+    <section class="section-wrap section-block" id="opensource">
+      <div class="section-heading"><span class="section-index">03 / OPEN SOURCE</span>
+        <h2>Learning by<br><em>contributing.</em></h2>
+      </div>
+      <div class="oss-card">
+        <div class="oss-mark">⌘</div>
+        <div class="oss-main"><span class="project-kicker">MERGED PULL REQUEST · OCT 2026</span>
+          <h3>noise-cancellation</h3>
+          <p>Added an optional JSON output mode to <code>wav_info.py</code>, including handling for infinite dBFS
+            values. Added tests and verified the test suite.</p>
+          <div class="tags"><span>Python</span><span>pytest</span><span>CLI tooling</span></div>
         </div>
-
+        <div class="oss-action"><span class="merged">✓ MERGED</span><a class="text-link"
+            href="https://github.com/GageLawton/noise-cancellation/pull/239" target="_blank" rel="noreferrer">PR #239
+            <b>↗</b></a></div>
+      </div>
+      <p class="section-note">I enjoy contributing, receiving feedback, and improving code collaboratively.</p>
     </section>
 
-
-    <!-- Profiles -->
-    <section class="section profiles">
-
-        <h2 class="section-title">Coding Profiles</h2>
-
-        <div class="profile-links">
-
-            <a href="https://github.com/itssarthakv" target="_blank">
-                GitHub
-            </a>
-
-            <a href="https://www.linkedin.com/in/sarthak-vashisth/" target="_blank">
-                LinkedIn
-            </a>
-
-            <a href="https://leetcode.com/u/sarthakkvashisth/" target="_blank">
-                LeetCode
-            </a>
-
+    <section class="section-wrap section-block dsa-block">
+      <div class="section-heading"><span class="section-index">04 / PROBLEM SOLVING</span>
+        <h2>One problem<br><em>at a time.</em></h2>
+      </div>
+      <div class="dsa-content">
+        <div>
+          <p class="about-lead">Consistent practice is helping me build stronger logic and a deeper understanding of
+            data structures and algorithms.</p>
+          <p>Currently working through DSA topics in C++ — with a focus on understanding patterns, writing clean
+            solutions, and learning from mistakes.</p><a class="button button-primary"
+            href="https://leetcode.com/u/sarthakkvashisth/" target="_blank" rel="noreferrer">Visit my LeetCode
+            <span>↗</span></a>
         </div>
-
+        <div class="leetcode-tile"><span class="tile-label">LEETCODE PROFILE</span><strong>144</strong><span>PROBLEMS
+            SOLVED</span>
+          <div class="tile-bottom">C++ <span>·</span> DSA <span>·</span> Consistency</div>
+        </div>
+      </div>
     </section>
 
-
-    <!-- Contact -->
-    <section id="contact" class="section">
-
-        <h2 class="section-title">Contact Me</h2>
-
-        <div class="contact-container">
-
-            <p>
-                Interested in connecting or collaborating?
-                Feel free to reach out.
-            </p>
-
-            <form id="contactForm">
-
-                <input
-                    type="text"
-                    id="name"
-                    placeholder="Your Name"
-                    required
-                >
-
-                <input
-                    type="email"
-                    id="email"
-                    placeholder="Your Email"
-                    required
-                >
-
-                <textarea
-                    id="message"
-                    rows="5"
-                    placeholder="Your Message"
-                    required
-                ></textarea>
-
-                <button type="submit" class="btn">
-                    Send Message
-                </button>
-
-            </form>
-
-        </div>
-
+    <section class="section-wrap contact-section" id="contact">
+      <span class="section-index">05 / GET IN TOUCH</span>
+      <h2>Have an idea?<br><em>Let's connect.</em></h2>
+      <p>I'm always happy to connect with fellow learners, developers, and people building interesting things.</p>
+      <div class="contact-links"><a href="https://github.com/itssarthakv" target="_blank" rel="noreferrer">GitHub
+          <span>↗</span></a><a href="https://leetcode.com/u/sarthakkvashisth/" target="_blank" rel="noreferrer">LeetCode
+          <span>↗</span></a><a href="https://mail.google.com/mail/?view=cm&fs=1&to=sarthakvashisth07@gmail.com"
+          target="_blank" rel="noopener noreferrer">
+          Email <span>↗</span>
+        </a></div>
     </section>
-
-
-    <!-- Footer -->
-    <footer>
-
-        <p>
-            © <span id="year"></span> Sarthak Vashisth.
-            All Rights Reserved.
-        </p>
-
-    </footer>
-
-
-    <script src="script.js"></script>
-
+  </main>
+  <footer class="site-footer section-wrap"><a class="brand" href="#home"><span
+        class="brand-mark">S</span><span>sarthak<span class="muted">.dev</span></span></a><span>Designed & built with
+      curiosity.</span><span>© <span id="year"></span> Sarthak Vashisth</span></footer>
+  <script src="script.js"></script>
 </body>
+
 </html>
